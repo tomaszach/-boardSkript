@@ -13,9 +13,9 @@ Všude bude nějaký error handler! appka bude vytvářet log a bude explicidně
 
     popřípadě by bylo pravděpodobně nejlepší udělat nějaký modul, který přes winget najde aktuální idčko appky, ale to asi v budoucnu nebo ho vždycky když něco failne růčo updatenout
 
-2. První co musím zajistit je, aby kód zjistil zdali appka není nainstalovaná
+2. První co musím zajistit je, aby kód zjistil zdali appka není nainstalovaná [ ]
     
-    čili musím zajistit, aby si powershell načetl při každý iteraci idčko a název aplikace do variebls... 
+    čili musím zajistit, aby si powershell načetl při každý iteraci idčko a název aplikace do variebls...       
 
     pravděpodobně udělám k idčku něco jako název app které se pak porovná s hodnotama v registrech... chci jít na to přes registry protože to je nejspolehlivější ověření
 
@@ -26,3 +26,4 @@ Všude bude nějaký error handler! appka bude vytvářet log a bude explicidně
 3. 
     
 
+    
