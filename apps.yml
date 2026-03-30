@@ -1,0 +1,11 @@
+apps:
+  - id: Google.Chrome
+  - id: 7zip.7zip
+  - id: XPFM2WPGW7NLVB #eset
+  - id: Google.GoogleDrive #google disk
+  - id: TeamViewer.TeamViewer
+  - id: TheDocumentFoundation.LibreOffice 
+  - id: Yubico.YubikeyManager
+  - id: Ghisler.TotalCommander
+  - id: OpenVPNTechnologies.OpenVPN
+  
